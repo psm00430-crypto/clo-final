@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Margiela, re-cut — 3D CLO 기말 작품</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+
+  <header class="bar">
+    <a class="bar__home" href="#top">Margiela, re-cut</a>
+    <nav class="bar__nav" aria-label="섹션 이동">
+      <a href="#analysis" data-nav="analysis">분석</a>
+      <a href="#sketches" data-nav="sketches">스케치</a>
+      <a href="#look-1" data-nav="look-1">룩 1</a>
+      <a href="#look-2" data-nav="look-2"><span class="m-hide">룩 </span>2</a>
+      <a href="#look-3" data-nav="look-3"><span class="m-hide">룩 </span>3</a>
+    </nav>
+  </header>
+
+  <div class="drag-tip" aria-hidden="true">드래그해서 돌려보기</div>
+
+  <main id="top">
+
+    <!-- ========== 첫 화면: 흰 천 아래 룩 1 ========== -->
+    <section class="hero" data-section="top">
+      <div class="hero__pin">
+        <h1 class="sr-only">Margiela, re-cut: Maison Margiela 2019 F/W를 바탕으로 한 3D CLO 기말 작품</h1>
+        <p class="hero__intro">Maison Margiela 2019 F/W</p>
+        <p class="hero__year">2026 2학기 기말</p>
+
+        <p class="hero__title" aria-hidden="true">
+          <span class="hero__line">Margiela,</span>
+          <span class="hero__line hero__line--2">re-cut</span>
+        </p>
+
+        <dl class="hero__meta">
+          <div><dt class="sr-only">이름</dt><dd class="ink">박상민</dd></div>
+          <div><dt class="sr-only">과목</dt><dd>3D 의상 캐드 2</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ========== FW19 분석 ========== -->
+    <section id="analysis" class="analysis" data-section="analysis">
+      <header class="chapter">
+        <p class="deboss chapter__mark" aria-hidden="true">2019</p>
+        <h2 class="chapter__title">Maison Margiela 2019 Fall–Winter</h2>
+        <p class="chapter__lead">존 갈리아노가 이끈 메종 마르지엘라의 2019 가을·겨울 레디 투 웨어. 2019년 2월 파리에서 남녀 모델이 함께 선 쇼로, 장식보다 재단을, 과잉보다 절제를 앞세운 시즌입니다.</p>
+      </header>
+
+      <article class="study">
+        <figure class="study__media veil"><img src="assets/analysis/01.jpg" alt="런웨이: 핀스트라이프 더블브레스트 재킷과 한쪽 다리를 잘라낸 워싱 데님 팬츠" /><span class="empty-note">assets/analysis/01.jpg</span><i class="cloth" aria-hidden="true"></i></figure>
+        <div class="study__text">
+          <h3>컨셉</h3>
+          <p>마르지엘라는 손으로 짓는 쿠튀르 라인 아티저널과 기성복 라인 레디 투 웨어를 함께 선보입니다. 저는 레디 투 웨어에 중점을 뒀습니다. 갈리아노가 아티저널에서 밀어붙인 재단 실험을, 매일 입을 수 있는 옷의 규칙 안에서 다시 풀어 보는 것이 이번 작업의 출발점입니다.</p>
+        </div>
+      </article>
+
+      <article class="study study--flip">
+        <figure class="study__media veil"><img src="assets/analysis/02.jpg" alt="런웨이: 흰 시침 스티치가 드러난 검정 테일러드 코트와 스커트" /><span class="empty-note">assets/analysis/02.jpg</span><i class="cloth" aria-hidden="true"></i></figure>
+        <div class="study__text">
+          <h3>실루엣</h3>
+          <p>바탕은 클래식한 남성복 테일러링입니다. 힘 있는 어깨와 더블브레스트 재킷이 중심을 잡고, 플란넬 코트가 드레스로, 승마 바지가 뷔스티에와 스커트로 바뀌듯 한 옷이 다른 옷의 형태를 빌려 옵니다. 남녀 구분 없이 입는 옷장에 가깝습니다.</p>
+        </div>
+      </article>
+
+      <article class="study">
+        <figure class="study__media veil"><img src="assets/analysis/03.jpg" alt="런웨이: 회색 울 재킷을 접어 감싼 베스트와 핀스트라이프 팬츠" /><span class="empty-note">assets/analysis/03.jpg</span><i class="cloth" aria-hidden="true"></i></figure>
+        <div class="study__text">
+          <h3>소재</h3>
+          <p>쇼에서는 헤링본, 플란넬, 해리스 트위드, 캐벌리 트윌처럼 전통 남성복 울 원단이 중심이었고, 여기에 인조 가죽 트렌치가 더해졌습니다. 익숙한 원단을 낯선 형태로 자르는 대비가 핵심입니다. 저는 그중 캐벌리 트윌의 단단한 사선 결을 이어받아, 같은 능직 계열인 데님과 트윌로 세 벌을 지었습니다. 룩 1은 올리브 블랙 데님에 네이비 트윌을 덧대고, 룩 2와 룩 3은 데님의 색과 워싱 차이로 층을 만들어 테일러링의 문법을 일상복 원단 위로 옮겼습니다.</p>
+        </div>
+      </article>
+
+      <!-- 컬러: 페이지에서 유일하게 색이 드러나는 곳 -->
+      <article class="study study--color">
+        <div class="swatches veil" aria-label="셀렉 디자인 컬러칩">
+          <div style="--c:#141909"><span>#141909<br />올리브 블랙<br />룩 1</span></div>
+          <div style="--c:#1B263E"><span>#1B263E<br />네이비<br />룩 2</span></div>
+          <div style="--c:#08091D"><span>#08091D<br />인디고 블랙<br />룩 3</span></div>
+          <div style="--c:#7B818D"><span>#7B818D<br />스톤워싱 그레이<br />룩 2</span></div>
+          <div style="--c:#ACAAB0"><span>#ACAAB0<br />워싱 그레이<br />룩 3</span></div>
+          <i class="cloth" aria-hidden="true"></i>
+        </div>
+        <div class="study__text">
+          <h3>컬러</h3>
+          <p>FW19는 검정과 회색 테일러링 위에 강렬한 디지털 프린트를 얹었습니다. 저는 그중 어두운 테일러링 톤만 이어받아, 셀렉된 세 벌에서 직접 색을 뽑았습니다. 룩 1의 올리브 블랙, 룩 2의 네이비, 룩 3의 인디고 블랙이 바탕이 되고, 스톤워싱 그레이와 워싱 그레이가 그 위에 빛을 더합니다. 솔기를 따라 들어간 흰 스티치가 모든 룩을 하나로 묶습니다.</p>
+        </div>
+      </article>
+
+      <article class="study study--flip">
+        <figure class="study__media veil"><img src="assets/analysis/05.jpg" alt="런웨이: 흰 시침 스티치로 몸의 선을 그린 차콜 울 케이프 코트" /><span class="empty-note">assets/analysis/05.jpg</span><i class="cloth" aria-hidden="true"></i></figure>
+        <div class="study__text">
+          <h3>디테일</h3>
+          <p>데코르티케는 익숙한 옷을 핵심 구조만 남기고 잘라내, 원래 옷의 기억만 남기는 마르지엘라의 기법입니다. FW19에서는 트렌치 밑단이 이렇게 잘려 나갔고, 코트 위에는 재단사의 흰 시침 스티치가 그대로 드러났습니다. 저는 이 데코르티케와 플랫 커팅을 제 방식으로 풀어, 소매·등판·바지를 잘라 몸이 드러나는 틈을 만들고 솔기마다 흰 스티치를 남겼습니다.</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- ========== 디자인 전개: 6개 → 3개 ========== -->
+    <section id="sketches" class="sketches" data-section="sketches">
+      <div class="sketches__pin">
+        <header class="sketches__head">
+          <h2 class="chapter__title">여섯 장의 스케치</h2>
+          <p class="sketches__note js-sketch-note" aria-live="polite">분석에서 고른 요소로 여섯 벌을 그렸습니다.</p>
+        </header>
+
+        <div class="sketches__track">
+          <figure class="sketch" data-look="1">
+            <div class="sketch__paper"><img src="assets/sketches/01.jpg" alt="스케치 1" /><span class="empty-note">sketches/01.jpg</span><i class="cloth sketch__sheet" aria-hidden="true"></i></div>
+            <figcaption><b>스케치 1</b></figcaption>
+          </figure>
+          <figure class="sketch">
+            <div class="sketch__paper"><img src="assets/sketches/02.jpg" alt="스케치 2" /><span class="empty-note">sketches/02.jpg</span><i class="cloth sketch__sheet" aria-hidden="true"></i></div>
+            <figcaption><b>스케치 2</b></figcaption>
+          </figure>
+          <figure class="sketch" data-look="2">
+            <div class="sketch__paper"><img src="assets/sketches/03.jpg" alt="스케치 3" /><span class="empty-note">sketches/03.jpg</span><i class="cloth sketch__sheet" aria-hidden="true"></i></div>
+            <figcaption><b>스케치 3</b></figcaption>
+          </figure>
+          <figure class="sketch">
+            <div class="sketch__paper"><img src="assets/sketches/04.jpg" alt="스케치 4" /><span class="empty-note">sketches/04.jpg</span><i class="cloth sketch__sheet" aria-hidden="true"></i></div>
+            <figcaption><b>스케치 4</b></figcaption>
+          </figure>
+          <figure class="sketch" data-look="3">
+            <div class="sketch__paper"><img src="assets/sketches/05.jpg" alt="스케치 5" /><span class="empty-note">sketches/05.jpg</span><i class="cloth sketch__sheet" aria-hidden="true"></i></div>
+            <figcaption><b>스케치 5</b></figcaption>
+          </figure>
+          <figure class="sketch">
+            <div class="sketch__paper"><img src="assets/sketches/06.jpg" alt="스케치 6" /><span class="empty-note">sketches/06.jpg</span><i class="cloth sketch__sheet" aria-hidden="true"></i></div>
+            <figcaption><b>스케치 6</b></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 룩 1~3 ========== -->
+    <section id="look-1" class="look" data-section="look-1">
+      <header class="look__head">
+        <p class="deboss look__no" aria-hidden="true">1</p>
+        <div>
+        <h2 class="look__title"><span class="sr-only">룩 1: </span>덧댄 패널 재킷과 절개 팬츠</h2>
+        <p class="look__from">스케치 1에서 발전</p>
+        </div>
+      </header>
+      <div class="viewer" data-drag>
+        <model-viewer src="assets/models/look1.glb" alt="룩 1 3D 모델, 드래그해서 회전" camera-controls disable-zoom disable-pan
+          auto-rotate auto-rotate-delay="3000" rotation-per-second="12deg" interaction-prompt="none"
+          touch-action="pan-y" shadow-intensity="0.6" exposure="1" camera-orbit="0deg 85deg auto"></model-viewer>
+        <p class="empty-note viewer__empty">assets/models/look1.glb을 넣으면<br />여기에서 3D로 돌려볼 수 있습니다</p>
+      </div>
+      <dl class="look__notes">
+        <div><dt>소재</dt><dd>올리브 블랙 데님, 네이비 트윌</dd></div>
+        <div><dt>핵심 디테일</dt><dd>앞판에 겹쳐 단 네이비 패널과 허리를 가로지르는 벨트, 소매와 등판의 절개, 다리를 따라 마름모로 열리는 팬츠 절개</dd></div>
+        <div><dt>FW19에서 가져온 것</dt><dd>데코르티케로 잘라낸 틈, 솔기를 드러내는 흰 시침 스티치</dd></div>
+        <div class="look__story"><dt>작업 과정</dt><dd>스케치 1에서 출발했습니다. 재킷 앞판 위에 네이비 패널을 별도 패턴으로 한 장 더 겹쳐, 두 벌의 재킷이 포개진 것처럼 보이게 했습니다. 팬츠는 옆선을 곡선으로 잘라 걸을 때마다 다리가 드러나도록 CLO에서 시뮬레이션했습니다.</dd></div>
+      </dl>
+      <div class="look__views">
+        <figure class="veil"><img src="assets/looks/look1-front.jpg" alt="룩 1 앞" /><span class="empty-note">look1-front.jpg</span><i class="cloth" aria-hidden="true"></i><figcaption>앞</figcaption></figure>
+        <figure class="veil"><img src="assets/looks/look1-back.jpg" alt="룩 1 뒤" /><span class="empty-note">look1-back.jpg</span><i class="cloth" aria-hidden="true"></i><figcaption>뒤</figcaption></figure>
+        <figure class="veil"><img src="assets/looks/look1-pattern.jpg" alt="룩 1 패턴" /><span class="empty-note">look1-pattern.jpg</span><i class="cloth" aria-hidden="true"></i><figcaption>패턴</figcaption></figure>
+        <figure class="veil"><img src="assets/looks/look1-flat.jpg" alt="룩 1 도식화" /><span class="empty-note">look1-flat.jpg</span><i class="cloth" aria-hidden="true"></i><figcaption>도식화</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="look-2" class="look" data-section="look-2">
+      <header class="look__head">
+        <p class="deboss look__no" aria-hidden="true">2</p>
+        <div>
+        <h2 class="look__title"><span class="sr-only">룩 2: </span>원 버튼 재킷과 겹친 롱스커트</h2>
+        <p class="look__from">스케치 3에서 발전</p>
+        </div>
+      </header>
+      <div class="viewer" data-drag>
+        <model-viewer src="assets/models/look2.glb" alt="룩 2 3D 모델, 드래그해서 회전" camera-controls disable-zoom disable-pan
+          auto-rotate auto-rotate-delay="3000" rotation-per-second="12deg" interaction-prompt="none"
+          touch-action="pan-y" shadow-intensity="0.6" exposure="1" camera-orbit="0deg 85deg auto"></model-viewer>
+        <p class="empty-note viewer__empty">assets/models/look2.glb을 넣으면<br />여기에서 3D로 돌려볼 수 있습니다</p>
+      </div>
+      <dl class="look__notes">
+        <div><dt>소재</dt><dd>인디고 데님, 네이비 데님, 스톤워싱 데님</dd></div>
+        <div><dt>핵심 디테일</dt><dd>소매와 치마의 지퍼 절개, 절개 사이로 보이는 살과 다른 텍스처의 원단</dd></div>
+        <div><dt>FW19에서 가져온 것</dt><dd>재킷이 스커트로 이어지듯 한 옷이 다른 옷의 형태를 빌려 오는 방식, 흰 시침 스티치</dd></div>
+        <div class="look__story"><dt>작업 과정</dt><dd>스케치 3에서 발전했습니다. 겉치마를 곡선 절개로 나눠, 그 틈으로 스톤워싱 데님 스커트가 보이도록 했습니다. 재킷은 일반적인 실루엣 속에서 디테일을 보여줄 수 있도록 절개와 지퍼를 사용해 해체된 느낌을 표현했습니다.</dd></div>
+      </dl>
+      <div class="look__views">
+        <figure class="veil"><img src="assets/looks/look2-front.jpg" alt="룩 2 앞" /><span class="empty-note">look2-front.jpg</span><i class="cloth" aria-hidden="true"></i><figcaption>앞</figcaption></figure>
+        <figure class="veil"><img src="assets/looks/look2-back.jpg" alt="룩 2 뒤" /><span class="empty-note">look2-back.jpg</span><i class="cloth" aria-hidden="true"></i><figcaption>뒤</figcaption></figure>
+        <figure class="veil"><img src="assets/looks/look2-pattern.jpg" alt="룩 2 패턴" /><span class="empty-note">look2-pattern.jpg</span><i class="cloth" aria-hidden="true"></i><figcaption>패턴</figcaption></figure>
+        <figure class="veil"><img src="assets/looks/look2-flat.jpg" alt="룩 2 도식화" /><span class="empty-note">look2-flat.jpg</span><i class="cloth" aria-hidden="true"></i><figcaption>도식화</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="look-3" class="look" data-section="look-3">
+      <header class="look__head">
+        <p class="deboss look__no" aria-hidden="true">3</p>
+        <div>
+        <h2 class="look__title"><span class="sr-only">룩 3: </span>곡선 절개 크롭 재킷과 레이어드 팬츠</h2>
+        <p class="look__from">스케치 5에서 발전</p>
+        </div>
+      </header>
+      <div class="viewer" data-drag>
+        <model-viewer src="assets/models/look3.glb" alt="룩 3 3D 모델, 드래그해서 회전" camera-controls disable-zoom disable-pan
+          auto-rotate auto-rotate-delay="3000" rotation-per-second="12deg" interaction-prompt="none"
+          touch-action="pan-y" shadow-intensity="0.6" exposure="1" camera-orbit="0deg 85deg auto"></model-viewer>
+        <p class="empty-note viewer__empty">assets/models/look3.glb을 넣으면<br />여기에서 3D로 돌려볼 수 있습니다</p>
+      </div>
+      <dl class="look__notes">
+        <div><dt>소재</dt><dd>인디고 데님, 그러데이션 워싱</dd></div>
+        <div><dt>핵심 디테일</dt><dd>바람개비 모양으로 자른 곡선 절개, 비대칭 플리츠 스커트</dd></div>
+        <div><dt>FW19에서 가져온 것</dt><dd>스커트와 바지를 한 몸처럼 겹치는 레이어링, 원래 옷의 형태를 잘라 남기는 데코르티케</dd></div>
+        <div class="look__story"><dt>작업 과정</dt><dd>스케치 5에서 발전했습니다. 데님 재킷의 여밈선을 곡선으로 바꿔 몸이 살짝 드러나게 하고, 패턴마다 워싱 그러데이션을 다르게 넣어 바랜 느낌을 냈습니다. 플리츠 스커트를 와이드 팬츠 위에 겹쳐 하나의 하의로 보이게 했습니다.</dd></div>
+      </dl>
+      <div class="look__views">
+        <figure class="veil"><img src="assets/looks/look3-front.jpg" alt="룩 3 앞" /><span class="empty-note">look3-front.jpg</span><i class="cloth" aria-hidden="true"></i><figcaption>앞</figcaption></figure>
+        <figure class="veil"><img src="assets/looks/look3-back.jpg" alt="룩 3 뒤" /><span class="empty-note">look3-back.jpg</span><i class="cloth" aria-hidden="true"></i><figcaption>뒤</figcaption></figure>
+        <figure class="veil"><img src="assets/looks/look3-pattern.jpg" alt="룩 3 패턴" /><span class="empty-note">look3-pattern.jpg</span><i class="cloth" aria-hidden="true"></i><figcaption>패턴</figcaption></figure>
+        <figure class="veil"><img src="assets/looks/look3-flat.jpg" alt="룩 3 도식화" /><span class="empty-note">look3-flat.jpg</span><i class="cloth" aria-hidden="true"></i><figcaption>도식화</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ========== 끝 ========== -->
+    <section class="end" data-section="end">
+      <p class="deboss end__mark" aria-hidden="true">fin.</p>
+      <h2 class="end__title">감사합니다</h2>
+      <p class="end__meta"><span class="ink">박상민</span><span>3D 의상 캐드 2</span></p>
+      <a class="end__top" href="#top">처음으로</a>
+    </section>
+  </main>
+  <dialog class="zoom" aria-label="사진 크게 보기">
+    <figure class="zoom__frame"><img class="zoom__img" alt="" /><figcaption class="zoom__cap"></figcaption></figure>
+    <button class="zoom__close" type="button">닫기</button>
+  </dialog>
+</body>
+</html>
